@@ -1,0 +1,35 @@
+# Securis
+
+> Securis es una consultora colombiana de análisis inteligente de riesgos, con sede en Bogotá. Aplica el proceso de ISO 31000:2018, las técnicas de evaluación de IEC 31010:2019 y la terminología de ISO 31073:2022 a territorios, instalaciones, corredores viales y portafolios. Cada cifra declara su fuente y su fecha de corte, y el método (fórmulas, pesos y versión) está documentado.
+
+Securis trabaja con territorios y organizaciones, no con personas (Ley 1581 de 2012). Sus resultados son medidas relativas de riesgo: orientan decisiones, pero no predicen hechos ni reemplazan el criterio profesional. ISO 31000 es una norma de directrices y no es certificable. Los datos de eventos reportados tienen subregistro y rezago.
+
+## Líneas de trabajo
+
+- Inteligencia territorial: tendencias del riesgo por municipio y comparación entre territorios. Unidad: municipio. Entrega: mapa gratuito y fichas municipales.
+- Inteligencia operacional: riesgo de una instalación u operación frente a su entorno, comparado con pares del mismo sector. Unidad: instalación u operación. Entrega: informe, matriz 5×5 y registro de riesgos.
+- Inteligencia vial: riesgo por corredor, con las afectaciones de puentes y vías que condicionan la continuidad. Unidad: corredor vial. Entrega: riesgo por corredor.
+- Inteligencia empresarial: el riesgo integrado a los sistemas de la organización. Unidad: portafolio. Entrega: API, alertas, monitoreo y datos abiertos.
+
+## Método (ISO 31000:2018)
+
+1. Alcance, contexto y criterios: qué se analiza, qué exige la operación y cuánto riesgo acepta la organización.
+2. Identificación: eventos, fuentes de riesgo y escenarios que surgen de los datos y del contexto.
+3. Análisis: probabilidad, consecuencia y eficacia real de los controles existentes.
+4. Valoración: comparación contra los criterios para decidir qué se atiende primero.
+5. Tratamiento: opciones, responsables y plazos para llevar cada riesgo a un nivel aceptable.
+
+La comunicación y consulta acompañan todo el análisis; el seguimiento, la revisión, el registro y el informe se repiten en cada actualización.
+
+## Páginas
+
+- [Inicio](https://securis.com.co/): enfoque, líneas de trabajo, método y marco normativo.
+- [Aviso legal y tratamiento de datos](https://securis.com.co/legal): condiciones de uso y política de datos personales.
+- [Securis Risk Intelligence](https://risk.securis.com.co/): plataforma de Securis con el índice de riesgo por municipio en Colombia.
+
+## Contacto
+
+- Comercial: botón «Hablar con un consultor» en https://securis.com.co/
+- Asuntos legales y datos personales: legal@securis.com.co
+- LinkedIn: https://www.linkedin.com/company/securiscolombia/
+- X: https://x.com/securisrisk
